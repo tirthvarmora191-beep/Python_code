@@ -25,3 +25,4 @@ elif percentage >= 50:
     print("Grade: D")
 else:
     print("Grade: F")
+print("thank you")
